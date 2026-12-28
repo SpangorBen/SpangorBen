@@ -16,19 +16,10 @@
 
 <br/>
 
-<a href="https://github-live-os.spangor.workers.dev/act?cmd=assist"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=assist&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=assist&mode=dark" alt="Assist Hero" /></picture></a>
-<a href="https://github-live-os.spangor.workers.dev/act?cmd=crit"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=crit&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=crit&mode=dark" alt="Overclock Crit" /></picture></a>
-<a href="https://github-live-os.spangor.workers.dev/act?cmd=shield"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=shield&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=shield&mode=dark" alt="Fortify Shield" /></picture></a>
-<a href="https://github-live-os.spangor.workers.dev/act?cmd=spectrum"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=spectrum&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=spectrum&mode=dark" alt="Shift Spectrum" /></picture></a>
-<a href="https://github-live-os.spangor.workers.dev/act?cmd=ping"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=ping&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=ping&mode=dark" alt="Ping Radar" /></picture></a>
-<a href="https://linkedin.com/in/hamzabenzzinbi"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=linkedin&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=linkedin&mode=dark" alt="Connect on LinkedIn" /></picture></a>
-
-<br/>
-
-<a href="https://github-live-os.spangor.workers.dev/act?cmd=lens:all"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=lens:all&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=lens:all&mode=dark" alt="All Systems" /></picture></a>
-<a href="https://github-live-os.spangor.workers.dev/act?cmd=lens:frontend"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=lens:frontend&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=lens:frontend&mode=dark" alt="Frontend to Edge" /></picture></a>
-<a href="https://github-live-os.spangor.workers.dev/act?cmd=lens:java"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=lens:java&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=lens:java&mode=dark" alt="Java Microservices" /></picture></a>
-<a href="https://github-live-os.spangor.workers.dev/act?cmd=lens:cloud"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/btn.svg?id=lens:cloud&mode=light" /><img src="https://github-live-os.spangor.workers.dev/btn.svg?id=lens:cloud&mode=dark" alt="Data and Cloud" /></picture></a>
+<a href="https://github-live-os.spangor.workers.dev/act?cmd=slot:1"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/slot.svg?n=1&mode=light" /><img src="https://github-live-os.spangor.workers.dev/slot.svg?n=1&mode=dark" alt="Action 1" /></picture></a>
+<a href="https://github-live-os.spangor.workers.dev/act?cmd=slot:2"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/slot.svg?n=2&mode=light" /><img src="https://github-live-os.spangor.workers.dev/slot.svg?n=2&mode=dark" alt="Action 2" /></picture></a>
+<a href="https://github-live-os.spangor.workers.dev/act?cmd=slot:3"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/slot.svg?n=3&mode=light" /><img src="https://github-live-os.spangor.workers.dev/slot.svg?n=3&mode=dark" alt="Action 3" /></picture></a>
+<a href="https://github-live-os.spangor.workers.dev/act?cmd=slot:4"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-live-os.spangor.workers.dev/slot.svg?n=4&mode=light" /><img src="https://github-live-os.spangor.workers.dev/slot.svg?n=4&mode=dark" alt="Action 4" /></picture></a>
 
 <br/><br/>
 
